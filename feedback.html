@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback - Student Academic Portal</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Student Academic Portal</h1>
+        <p><strong>Feedback Form</strong></p>
+    </header>
+
+    <hr>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="profile.html">Profile</a> |
+        <a href="courses.html">Courses</a> |
+        <a href="grades.html">Grades</a> |
+        <a href="timetable.html">Timetable</a> |
+        <a href="feedback.html"><strong>Feedback</strong></a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+
+        <section>
+
+            <h2>Submit Your Feedback</h2>
+
+            <form>
+
+                <fieldset>
+
+                    <legend><strong>Student Feedback Form</strong></legend>
+
+                    <!-- Name -->
+                    <label for="name"><strong>Full Name:</strong></label><br>
+                    <input type="text" id="name" name="name" placeholder="Enter your name">
+                    <br><br>
+
+                    <!-- Email -->
+                    <label for="email"><strong>Email:</strong></label><br>
+                    <input type="email" id="email" name="email" placeholder="Enter your email">
+                    <br><br>
+
+                    <!-- Course -->
+                    <label for="course"><strong>Select Course:</strong></label><br>
+                    <select id="course" name="course">
+                        <option>Web Development</option>
+                        <option>Programming in C</option>
+                        <option>Mathematics</option>
+                        <option>Database Management</option>
+                    </select>
+                    <br><br>
+
+                    <!-- Rating -->
+                    <strong>Rate the Course:</strong><br>
+
+                    <input type="radio" id="r1" name="rating" value="1">
+                    <label for="r1">1</label>
+
+                    <input type="radio" id="r2" name="rating" value="2">
+                    <label for="r2">2</label>
+
+                    <input type="radio" id="r3" name="rating" value="3">
+                    <label for="r3">3</label>
+
+                    <input type="radio" id="r4" name="rating" value="4">
+                    <label for="r4">4</label>
+
+                    <input type="radio" id="r5" name="rating" value="5">
+                    <label for="r5">5</label>
+
+                    <br><br>
+
+                    <!-- Comments -->
+                    <label for="comments"><strong>Feedback:</strong></label><br>
+                    <textarea id="comments" name="comments" rows="4" cols="50"
+                        placeholder="Enter your feedback"></textarea>
+
+                    <br><br>
+
+                    <!-- Buttons -->
+                    <input type="submit" value="Submit Feedback">
+                    <input type="reset" value="Clear Form">
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Student Academic Portal | All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>
